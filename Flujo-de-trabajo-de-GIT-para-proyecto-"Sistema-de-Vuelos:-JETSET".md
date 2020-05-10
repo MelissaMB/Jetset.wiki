@@ -1,5 +1,6 @@
 # Indicaciones Previas #
 
+***
 Tenemos por defecto una rama remota master (rama principal) que se utilizará para mantener una versión estable del sistema, por lo que no se trabajará directamente en la rama remota master.
 
 Para ello se ha creado la rama remota *desarrollo* para que cada miembro del equipo del proyecto "Sistema de Vuelos: JETSET" agregue frecuentemente sus commits con el progreso de su trabajo y cada vez que se llegue a un punto estable del proyecto, la rama remota desarrollo se fusionará con la rama remota master. Con este flujo de trabajo se pretende mantener una versión funcional del sistema en la rama remota master.
